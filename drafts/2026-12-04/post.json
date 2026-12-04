@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "topic": "BUILD: a 20-minute first cushion step, picking one monthly bill as a starter savings goal, giving it a named separate spot in your banking app, and moving one small amount today",
+  "pillar": "BUILD: the first-hour setup and slow foundations (list your accounts, pull your credit report, change passwords, list bills, a small cushion).",
+  "offer": "workbook",
+  "cover_mood": "phone",
+  "caption": "Your first cushion can be the size of one bill.\nPick one monthly bill, like electric, and circle the amount. That is your goal.\nGive it its own savings spot in your banking app and name it Cushion.\nMove one small amount today, then again next payday.\nSave this so it is handy on payday.\nIf you want a page to track it, the Day Zero Workbook is $17 at the link in bio.\nDay one counts.\n\nGeneral education, not financial advice.\n\n#lifeafterdivorce #startingover #emergencyfund #moneybasics #divorcedwomen",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Your first cushion can be one bill big",
+      "subtitle": "A calm 20-minute BUILD step"
+    },
+    {
+      "type": "text",
+      "kicker": "BUILD",
+      "title": "A cushion is money set aside for surprises",
+      "body": "It sits apart from your everyday money, so it is easier to leave alone. Your first one only needs to cover one small surprise. That is a real start.",
+      "items": []
+    },
+    {
+      "type": "list",
+      "kicker": "Step one, about 5 minutes",
+      "title": "Pick your first goal",
+      "body": "",
+      "items": [
+        "Find one bill you pay every month, like electric or phone",
+        "Circle the amount on last month's statement",
+        "Write that amount at the top of a page as your goal",
+        "Example with made-up numbers: an $85 bill means an $85 goal"
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "Step two, about 10 minutes",
+      "title": "Give it a separate home",
+      "body": "",
+      "items": [
+        "Open your banking app on your phone",
+        "Look for a savings account or a way to add one",
+        "Rename it Cushion so you know its job",
+        "Questions about fees? Your bank can explain them"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "Step three, about 5 minutes",
+      "title": "Move one small amount today",
+      "body": "Pick an amount that leaves your must-pays alone. Example with made-up numbers: $10 today, then $10 each payday. Small is fine. You are building a habit.",
+      "items": []
+    },
+    {
+      "type": "text",
+      "kicker": "Good to know",
+      "title": "Using it counts too",
+      "body": "If a surprise comes and you spend the cushion, it did its job. Write the date on your page, then start filling it again on your next payday.",
+      "items": []
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Keep this one for payday",
+      "body": "Save this post so it is here on your next payday. The Day Zero Workbook has a page for your cushion goal, if you want one. It is in my Stan store, link in bio. Day one counts.",
+      "items": []
+    }
+  ],
+  "images": [
+    "drafts/2026-12-04/01.jpg",
+    "drafts/2026-12-04/02.jpg",
+    "drafts/2026-12-04/03.jpg",
+    "drafts/2026-12-04/04.jpg",
+    "drafts/2026-12-04/05.jpg",
+    "drafts/2026-12-04/06.jpg",
+    "drafts/2026-12-04/07.jpg"
+  ]
+}
